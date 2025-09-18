@@ -1,0 +1,63 @@
+.video-main_grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    column-gap:16px;
+    row-gap:38px;
+ }       
+    
+.video_profile_grid{
+    display:grid;
+    grid-template-columns:35px 1fr;
+}   
+
+.thumbnail{
+    width:100%;
+} 
+.block1-section1{
+    position:relative;
+}
+.video-time{
+    position:absolute;
+    bottom:10px;
+    right:8px;
+    background-color:black;
+    color:white;
+    font-size: 15px;
+    font-family:roboto,Arial;
+}
+.google{
+ cursor:pointer;
+font-family:Roboto, Arial, sans-serif;
+font-size:14px;
+font-weight:700;
+margin-bottom:10px;
+}    
+.author,.views{
+color:rgb(96, 96, 96);
+font-family:roboto, Arial, sans-serif;
+font-size:12px;
+margin-bottom:6px;
+}   
+.block2-section1{
+    position:relative;
+}
+.laugh{
+ color:rgb(0, 0, 0);
+ cursor:pointer;
+font-family:Roboto, Arial, sans-serif;
+font-size:14px;
+font-weight:700;
+}
+.profileblock-1{
+display:inline-block;
+vertical-align:top;
+}
+.videoinfoblock-1{
+display:inline-block;
+width:200px;
+}
+.profileimage-1{
+vertical-align:top;
+width:35px;
+border-radius:20px;
+}

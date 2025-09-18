@@ -1,0 +1,112 @@
+.sidebar1{
+    position:fixed;
+    display:flex;
+    flex-direction:column;  
+    align-items:center;
+    position:fixed;
+    top:55px;
+    left:0;
+    bottom:0;
+    width:75px;
+    background-color:rgb(247, 247, 247);
+    border-right-color:black;
+    z-index:2;
+}
+.Shome{
+    margin-top:60px;
+    margin-bottom:40px;
+    width:30px;
+    height:30px;
+}
+.hometag{
+    position:absolute;
+    width:35px;
+    height:15px;
+    top:90px;
+    bottom:510px;
+    color:black;
+    font-family:roboto,Arial;
+    font-size:11px;
+    padding-left:5px;
+}
+.explore{
+    margin-top:0;
+    margin-bottom:40px;
+    width:30px;
+    height:30px;
+}
+.Exploretag{
+    position:absolute;
+    width:50px;
+    height:15px;
+    top:160px;
+    bottom:440px;
+    color:black;
+    font-family:roboto,Arial;
+    font-size:11px;
+    padding-left:6px;
+    padding-left:12px;
+}
+.Ssubscription{
+    margin-bottom:40px; 
+    width:30px;
+    height:30px;
+}
+.subtag{
+    position:absolute;
+    width:60px;
+    height:15px;
+    top:230px;
+    bottom:37px;
+    color:black;
+    font-family:roboto,Arial;
+    font-size:11px;
+    padding-right:4px;
+}
+.Soriginal{
+    margin-bottom:40px;
+    width:30px;
+    height:30px;
+}
+.origintag{
+    position:absolute;
+    width:35px;
+    height:15px;
+    top:295px;
+    bottom:305px;
+    color:black;
+    font-family:roboto,Arial;
+    font-size:11px;
+    padding-right:12px;
+
+}
+.Smusic{
+    margin-bottom:40px;
+    width:30px;
+    height:30px;
+}
+.musictag{
+    position:absolute;
+    width:71px;
+    height:15px;
+    top:370px;
+    bottom:230px;
+    color:black;
+    font-family:roboto,Arial;
+    font-size:11px;
+}
+.Slibrary{
+    margin-bottom:40px;
+    width:30px;
+    height:30px;
+}
+.libtag{
+    position:absolute;
+    width:35px;
+    height:15px;
+    top:440px;
+    bottom:160px;
+    color:black;
+    font-family:roboto,Arial;
+    font-size:11px;
+}
